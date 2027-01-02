@@ -1,6 +1,15 @@
 {
-  "originHash" : "7975b4984a05a361f87c8352bf147d53e327c5392fa2b5e01e7f4ff03b5dc4c8",
+  "originHash" : "83106c4a4fd7941706c6d59c2e235b2bfa96cc4fb99d50f726920c451fd7a49e",
   "pins" : [
+    {
+      "identity" : "lorenzokit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LorenzoWoodTech/LorenzoKit.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "2bcd74cbec3666ff93a8788bb658f8de812b6622"
+      }
+    },
     {
       "identity" : "sfsafesymbols",
       "kind" : "remoteSourceControl",
